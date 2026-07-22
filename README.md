@@ -1,16 +1,14 @@
-## Hi there 👋
-
-<!--
-**chris24xd/chris24xd** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Yo
+Chris24XD, 18 y.o, Greek, passionate about programming. Need I say more?
+## Languages I use
+[![My Skills](https://skillicons.dev/icons?i=cpp,cs)](https://skillicons.dev)
+## Check out
+### BEER:
+[![](beer.gif)](https://chris-videos-greek.itch.io/beer?secret=Y4xEWm8rezQKlwGfUwWpVsta688)
+### Angry Birds Epic My Balls Itch:
+[![did the title get you? I hope so](abeMyBallsItch.png)](https://chris-videos-greek.itch.io/abe-balls-itch)
+## Socials
+- Discord (will not accept if you don't inform me beforehand): **chris24xd**
+- [Reddit](https://www.reddit.com/user/Chris24XD/)
+- [Itch.io](https://chris-videos-greek.itch.io)
+- [Soundcloud](https://soundcloud.com/user-695420885)
